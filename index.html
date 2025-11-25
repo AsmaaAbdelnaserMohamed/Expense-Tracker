@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1>Expense Tracker</h1>
+
+    <form id="expense-form">
+        <input id="title" placeholder="title" required />
+        <input id="amount" type="number" placeholder="amount" required min="0.01" step="0.01" />
+        <select id="category">
+            <option value="Food">Food</option>
+            <option value="Transport">Transport</option>
+            <option value="Bills">Bills</option>
+            <option value="Clothes">Clothes</option>
+            <option value="Education">Education</option>
+            <option value="Other">Other</option>
+        </select>
+        <input id="date" type="date" />
+        <button type="submit">Add</button>
+    </form>
+
+    <div id="serchDev">
+        <label>Filter :
+            <select id="filter">
+                <option value="All">All</option>
+                <option value="Food">Food</option>
+                <option value="Transport">Transport</option>
+                <option value="Bills">Bills</option>
+                <option value="Clothes">Clothes</option>
+                <option value="Education">Education</option>
+                <option value="Other">Other</option>
+            </select>
+        </label>
+    </div>
+
+
+    <table id="expenses-table">
+        <thead>
+            <tr>
+                <th>title</th>
+                <th>amount</th>
+                <th>category</th>
+                <th>date</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <div id="totalSum">Total Sum: <span id="total">0.00</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

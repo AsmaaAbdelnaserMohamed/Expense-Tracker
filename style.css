@@ -1,0 +1,227 @@
+/* ========== Global Style ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f0f1d, #1b1b3a, #240046);
+    min-height: 100vh;
+    padding: 40px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ========== Page Title ========== */
+h1 {
+    font-size: 40px;
+    margin-bottom: 25px;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #ff00ea, #7a5cff, #00eaff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 2px;
+}
+
+/* ========== Glass Container ========== */
+form,
+table,
+#total {
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 25px rgba(128, 0, 255, 0.25);
+}
+
+/* ========== Expense Form ========== */
+form {
+    width: 800px;
+    padding: 20px;
+    border-radius: 18px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) auto;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+form input,
+form select {
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+form input:focus,
+form select:focus {
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 0 12px #7a5cff;
+}
+
+form button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(135deg, #8a00ff, #ff00ea);
+    color: white;
+    transition: 0.3s;
+}
+
+form button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #b14bff;
+}
+
+/* ========== Filter Dropdown ========== */
+/* #filter {
+        width: 250px;
+        padding: 12px;
+        margin-bottom: 20px;
+        background: rgba(255, 255, 255, 0.15);
+        border-radius: 12px;
+        color: #fff;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        outline: none;
+        transition: 0.3s;
+    } */
+
+#filter:hover,
+#filter:focus {
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 0 12px #00eaff;
+}
+
+/* ========== Table ========== */
+table {
+    width: 800px;
+    border-collapse: collapse;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+thead {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+thead th {
+    padding: 14px;
+    font-size: 16px;
+}
+
+tbody td {
+    padding: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #ddd;
+    font-size: 15px;
+}
+
+tbody tr {
+    transition: 0.3s;
+}
+
+tbody tr:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+/* ========== Delete Button ========== */
+.delete-btn {
+    padding: 7px 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff0066, #ff0040);
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.delete-btn:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 12px #ff3366;
+}
+
+/* ========== Total Box ========== */
+#total {
+    margin-top: 25px;
+    padding: 15px 25px;
+    border-radius: 16px;
+    font-size: 26px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #7a5cff90, #00eaff80);
+    box-shadow: 0 0 18px rgba(0, 255, 255, 0.3);
+}
+
+
+/* form select,
+#filter {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    padding: 12px 40px 12px 14px;
+    border: none;
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.12);
+    color: #fcfcfc;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='14' height='10' viewBox='0 0 14 10' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M1 1L7 9L13 1' stroke='%23ffffff' stroke-width='2'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    background-size: 14px;
+} */
+
+form select:hover,
+#filter:hover {
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 0 10px #7a5cff;
+}
+
+form select:focus,
+#filter:focus {
+    background: rgba(255, 255, 255, 0.28);
+    box-shadow: 0 0 12px #00eaff;
+}
+
+
+#totalSum {
+    margin-top: 40px;
+}
+
+/* #filter option {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fcfcfc;
+} */
+
+#serchDev {
+    text-align: center;
+    margin: 20px;
+    font-size: 25px;
+}
+
+select#filter ,option{
+    padding: 5px 5px;
+    text-align: center;
+    width: 200px;
+    font-size: 20px;
+    background: #4c4b64;
+    border-radius: 10px;
+    color: white;
+}
+
+
